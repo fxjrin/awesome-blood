@@ -157,6 +157,8 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [batatui](https://github.com/orhun/batatui) - Terminal UI library for Blood, ported from Ratatui.
 - [Blood Engine](https://github.com/4cecoder/bloodengine) - Early-stage 3D game engine written in Blood for Apple silicon Macs, with rollback netcode, physics, cloth, crowds of animated people and a walkable seaside Rio town.
 - [Blood Native](https://github.com/erkamyaman/blood-native) - Early-alpha library for iOS and Android apps in Blood, drawn with native views through React Native's Fabric renderer and run with Expo.
+- [Blood Stellar core](https://github.com/bloodstellar/core) - Experimental, unaudited packages that read, check and apply Stellar ledgers, with a server for the history part of Stellar's RPC.
+- [Blood Stellar sdk](https://github.com/bloodstellar/sdk) - Experimental, unaudited library and tools to write, test and deploy Stellar smart contracts in Blood on test networks.
 - [Blood TA](https://github.com/xsa-dev/blood-ta) - Technical analysis library written in Blood that computes selected indicators such as EMA, RSI, and ATR from streaming or historical market data.
 - [blood-bag](https://github.com/jramirez-codes/blood-bag) - Embeds a folder of files in a Blood program as generated source, with compression, HTTP serving and a CI check that the code is current (pre-alpha, built with Blood `0.0.28`).
 - [blood-bank](https://github.com/JustAGuy3103/blood-bank) - Reads CAMT, MT940 and MT942 bank statements into one model and writes CSV.
